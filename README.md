@@ -15,17 +15,16 @@ Este projeto é o **backend** do sisteme Learning Roadmap Manager, entregue como
   - **Pydantic** - validação de dados
   - **SQLite** - banco de dados
 
-  ## Estrutura do Projeto
-
+## Estrutura do Projeto
+```
 roadmap-manager-api/
 ├── app/
-│   ├── init.py        # Configuração da aplicação Flask
+│   ├── __init__.py    # Configuração da aplicação Flask
 │   ├── models.py      # Definição do banco de dados
 │   └── routes.py      # Todas as rotas da API
 ├── run.py             # Ponto de entrada da aplicação
 └── requirements.txt   # Dependências do projeto
-
-
+```
 ## Instalação
 
 ### Pré-Requisitos
